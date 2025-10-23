@@ -2,11 +2,7 @@
 # this is the structure of how will we write the github actions
 # we create a workflow, give a name to workflow
 name: workflow1
-on: workflow_dispatch  
-  -push
-  -fork
-  -commit
-  -pull_request
+on: workflow_dispatch
 jobs: 
   job1: 
     runs-on: ubuntu-latest

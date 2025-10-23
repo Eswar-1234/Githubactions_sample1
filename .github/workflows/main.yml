@@ -1,0 +1,22 @@
+---
+# this is the structure of how will we write the github actions
+# we create a workflow, give a name to workflow
+Name: workflow1
+on: workflow_dispatch 
+  -push
+  -fork
+  -commit
+  -pullrequest
+jobs: 
+  job1: 
+    runs-on: ubuntu-latest
+    steps: 
+      - Name: Execute a linux command 
+        run: echo "Hello all"
+  job2: 
+    runs-on: ubuntu-24.04
+    steps:
+      - Name: Execute a set of linux commands
+        run: | 
+          hostname -s  
+          echo "Thank you all"         
